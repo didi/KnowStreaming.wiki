@@ -1,1 +1,1 @@
-[Know Streaming采用AGPL开源协议进行分发](https://github.com/didi/KnowStreaming)开源协议 [京ICP备2021028563号](https://beian.miit.gov.cn/)审查备案
+[Know Streaming采用AGPL开源协议进行分发](https://github.com/didi/KnowStreaming)开源协议
