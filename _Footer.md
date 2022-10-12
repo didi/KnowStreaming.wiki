@@ -1,1 +1,1 @@
-[Know Streaming采用AGPL开源协议进行分发](https://github.com/didi/KnowStreaming)开源协议
+[Know Streaming采用AGPL开源协议进行分发] (https://github.com/didi/KnowStreaming)开源协议
